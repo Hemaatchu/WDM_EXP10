@@ -29,9 +29,7 @@ To create a project for Sentimental Analysis on Any Dataset a Using Rapidminer
     <p>e. Click on the "Run" button to export the sentiment analysis results to a new Excel file.
 
 ### Output:
-
 <img width="947" height="590" alt="image" src="https://github.com/user-attachments/assets/18f8c304-3f74-4c6a-b43d-8857cad5eb3d" />
-
 <img width="927" height="602" alt="image" src="https://github.com/user-attachments/assets/aaa4e140-a2df-4179-9576-80ca9deea399" />
 
 ### Result:
