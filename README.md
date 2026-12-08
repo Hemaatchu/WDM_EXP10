@@ -1,6 +1,9 @@
 ### EX10 [PROJECT] Sentimental Analysis on Any Dataset Using Rapidminer
-### DATE: 
-### AIM: To create a project for Sentimental Analysis on Any Dataset a Using Rapidminer
+### NAME : Hemavathy.S
+### REG NO : 212223230076
+### DATE: 08-12-2026
+### AIM: 
+To create a project for Sentimental Analysis on Any Dataset a Using Rapidminer
 ### Description: 
 <div align = "justify">
 
@@ -27,4 +30,9 @@
 
 ### Output:
 
+<img width="947" height="590" alt="image" src="https://github.com/user-attachments/assets/18f8c304-3f74-4c6a-b43d-8857cad5eb3d" />
+
+<img width="927" height="602" alt="image" src="https://github.com/user-attachments/assets/aaa4e140-a2df-4179-9576-80ca9deea399" />
+
 ### Result:
+Therefore,Sentimental Analysis on Any Dataset Using Rapidminer is done.
